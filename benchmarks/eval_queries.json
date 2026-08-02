@@ -1,0 +1,204 @@
+{
+  "queries": [
+    {
+      "query": "machine learning",
+      "relevant_titles": ["Machine learning", "Deep learning", "Supervised learning", "Neural network"]
+    },
+    {
+      "query": "World War II",
+      "relevant_titles": ["World War II", "Second World War", "Adolf Hitler", "Nazi Germany"]
+    },
+    {
+      "query": "python programming language",
+      "relevant_titles": ["Python (programming language)", "Python", "Guido van Rossum"]
+    },
+    {
+      "query": "black hole",
+      "relevant_titles": ["Black hole", "Event horizon", "Singularity", "Hawking radiation"]
+    },
+    {
+      "query": "climate change global warming",
+      "relevant_titles": ["Climate change", "Global warming", "Greenhouse gas", "Carbon dioxide"]
+    },
+    {
+      "query": "quantum mechanics",
+      "relevant_titles": ["Quantum mechanics", "Quantum physics", "Wave function", "Heisenberg uncertainty principle"]
+    },
+    {
+      "query": "DNA genetics",
+      "relevant_titles": ["DNA", "Gene", "Genetics", "Chromosome", "RNA"]
+    },
+    {
+      "query": "solar system planets",
+      "relevant_titles": ["Solar System", "Planet", "Mars", "Jupiter", "Saturn"]
+    },
+    {
+      "query": "ancient Rome history",
+      "relevant_titles": ["Ancient Rome", "Roman Empire", "Julius Caesar", "Roman Republic"]
+    },
+    {
+      "query": "artificial intelligence",
+      "relevant_titles": ["Artificial intelligence", "AI", "Machine learning", "Robot"]
+    },
+    {
+      "query": "United States president",
+      "relevant_titles": ["President of the United States", "United States", "White House"]
+    },
+    {
+      "query": "photosynthesis plants",
+      "relevant_titles": ["Photosynthesis", "Plant", "Chlorophyll", "Chloroplast"]
+    },
+    {
+      "query": "internet history",
+      "relevant_titles": ["Internet", "World Wide Web", "ARPANET", "Tim Berners-Lee"]
+    },
+    {
+      "query": "Albert Einstein relativity",
+      "relevant_titles": ["Albert Einstein", "Theory of relativity", "Special relativity", "E=mc2"]
+    },
+    {
+      "query": "human evolution",
+      "relevant_titles": ["Human evolution", "Homo sapiens", "Natural selection", "Charles Darwin"]
+    },
+    {
+      "query": "French Revolution",
+      "relevant_titles": ["French Revolution", "Napoleon Bonaparte", "Reign of Terror", "Bastille"]
+    },
+    {
+      "query": "antibiotics bacteria",
+      "relevant_titles": ["Antibiotic", "Bacteria", "Penicillin", "Alexander Fleming"]
+    },
+    {
+      "query": "stock market economy",
+      "relevant_titles": ["Stock market", "Stock exchange", "Economy", "Wall Street"]
+    },
+    {
+      "query": "Shakespeare plays",
+      "relevant_titles": ["William Shakespeare", "Hamlet", "Romeo and Juliet", "Macbeth"]
+    },
+    {
+      "query": "periodic table elements",
+      "relevant_titles": ["Periodic table", "Chemical element", "Atom", "Chemistry"]
+    },
+    {
+      "query": "Olympic Games sports",
+      "relevant_titles": ["Olympic Games", "Summer Olympics", "Sport", "Athletics"]
+    },
+    {
+      "query": "democracy government",
+      "relevant_titles": ["Democracy", "Government", "Parliament", "Election"]
+    },
+    {
+      "query": "space exploration NASA",
+      "relevant_titles": ["NASA", "Space exploration", "Moon landing", "Apollo program"]
+    },
+    {
+      "query": "Bitcoin cryptocurrency",
+      "relevant_titles": ["Bitcoin", "Cryptocurrency", "Blockchain", "Ethereum"]
+    },
+    {
+      "query": "Harry Potter",
+      "relevant_titles": ["Harry Potter", "J. K. Rowling", "Hogwarts", "Hermione Granger"]
+    },
+    {
+      "query": "human brain neuroscience",
+      "relevant_titles": ["Human brain", "Neuroscience", "Neuron", "Cerebral cortex"]
+    },
+    {
+      "query": "Amazon rainforest biodiversity",
+      "relevant_titles": ["Amazon rainforest", "Rainforest", "Biodiversity", "Deforestation"]
+    },
+    {
+      "query": "Isaac Newton gravity",
+      "relevant_titles": ["Isaac Newton", "Gravity", "Newton's laws of motion", "Calculus"]
+    },
+    {
+      "query": "Renaissance art painting",
+      "relevant_titles": ["Renaissance", "Leonardo da Vinci", "Michelangelo", "Painting"]
+    },
+    {
+      "query": "computer science algorithms",
+      "relevant_titles": ["Algorithm", "Computer science", "Data structure", "Sorting algorithm"]
+    },
+    {
+      "query": "vaccine immunology",
+      "relevant_titles": ["Vaccine", "Immune system", "Immunology", "Antibody"]
+    },
+    {
+      "query": "African continent countries",
+      "relevant_titles": ["Africa", "Egypt", "Nigeria", "South Africa", "Kenya"]
+    },
+    {
+      "query": "Shakespeare tragedy",
+      "relevant_titles": ["Hamlet", "Macbeth", "King Lear", "Othello"]
+    },
+    {
+      "query": "electricity magnetism",
+      "relevant_titles": ["Electricity", "Magnetism", "Electromagnetism", "James Clerk Maxwell"]
+    },
+    {
+      "query": "philosophy ethics",
+      "relevant_titles": ["Philosophy", "Ethics", "Aristotle", "Plato", "Socrates"]
+    },
+    {
+      "query": "Jazz music history",
+      "relevant_titles": ["Jazz", "Music", "Blues", "Louis Armstrong"]
+    },
+    {
+      "query": "ocean marine biology",
+      "relevant_titles": ["Ocean", "Marine biology", "Coral reef", "Whale"]
+    },
+    {
+      "query": "nuclear energy reactor",
+      "relevant_titles": ["Nuclear energy", "Nuclear reactor", "Uranium", "Fission"]
+    },
+    {
+      "query": "language linguistics grammar",
+      "relevant_titles": ["Linguistics", "Language", "Grammar", "Syntax"]
+    },
+    {
+      "query": "India history culture",
+      "relevant_titles": ["India", "Indian history", "Hinduism", "Mughal Empire"]
+    },
+    {
+      "query": "football soccer rules",
+      "relevant_titles": ["Association football", "Football", "FIFA", "World Cup"]
+    },
+    {
+      "query": "China economy trade",
+      "relevant_titles": ["China", "Chinese economy", "Silk Road", "Trade"]
+    },
+    {
+      "query": "telescope astronomy stars",
+      "relevant_titles": ["Telescope", "Astronomy", "Star", "Galaxy", "Milky Way"]
+    },
+    {
+      "query": "social media internet culture",
+      "relevant_titles": ["Social media", "Facebook", "Twitter", "Instagram"]
+    },
+    {
+      "query": "medieval castle knights",
+      "relevant_titles": ["Castle", "Middle Ages", "Knight", "Feudalism"]
+    },
+    {
+      "query": "Eiffel Tower France Paris",
+      "relevant_titles": ["Eiffel Tower", "Paris", "France", "Gustave Eiffel"]
+    },
+    {
+      "query": "cancer treatment medicine",
+      "relevant_titles": ["Cancer", "Chemotherapy", "Radiation therapy", "Oncology"]
+    },
+    {
+      "query": "Einstein special relativity",
+      "relevant_titles": ["Special relativity", "Albert Einstein", "Speed of light", "Time dilation"]
+    },
+    {
+      "query": "Greek mythology gods",
+      "relevant_titles": ["Greek mythology", "Zeus", "Athena", "Olympian Gods", "Hercules"]
+    },
+    {
+      "query": "programming language compiler",
+      "relevant_titles": ["Programming language", "Compiler", "Interpreter", "Assembly language"]
+    }
+  ]
+}

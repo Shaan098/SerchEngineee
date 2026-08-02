@@ -1,0 +1,1 @@
+"""searchengine.api — FastAPI application."""
